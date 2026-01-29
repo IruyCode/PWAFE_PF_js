@@ -1,0 +1,164 @@
+/*
+ * Botão base reutilizável para ações gerais
+ * Aplica espaçamento, arredondamento, fonte e transições
+ */
+.btn-base {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.625rem 1.25rem;
+    border-radius: 0.75rem;
+    font-weight: 500;
+    transition: all 0.2s;
+    user-select: none;
+}
+/* Efeito de elevação ao passar o mouse */
+.btn-base:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 16px 0 rgba(0,0,0,0.10);
+}
+/* Efeito de clique */
+.btn-base:active {
+    transform: scale(0.95);
+    box-shadow: 0 2px 8px 0 rgba(0,0,0,0.08);
+}
+/* Destaque ao focar via teclado */
+.btn-base:focus-visible {
+    outline: 2px solid #6366f1;
+    outline-offset: 2px;
+}
+/* Estilos Customizados para Pomodoro Timer */
+
+/* Botões */
+.btn-primary {
+    background: linear-gradient(to right, #8b5cf6, #6366f1);
+    color: #fff;
+    font-weight: 600;
+    border-radius: 0.5rem;
+    box-shadow: 0 2px 8px 0 rgba(139,92,246,0.12);
+    transition: all 0.2s;
+}
+.btn-primary:hover {
+    background: linear-gradient(to right, #7c3aed, #4f46e5);
+    transform: translateY(-2px) scale(1.03);
+    box-shadow: 0 4px 16px 0 rgba(139,92,246,0.18);
+}
+
+.btn-warning {
+    background: linear-gradient(to right, #facc15, #f59e42);
+    color: #fff;
+    font-weight: 600;
+    border-radius: 0.5rem;
+    box-shadow: 0 2px 8px 0 rgba(251,191,36,0.12);
+    transition: all 0.2s;
+}
+.btn-warning:hover {
+    background: linear-gradient(to right, #eab308, #ea580c);
+    transform: translateY(-2px) scale(1.03);
+    box-shadow: 0 4px 16px 0 rgba(251,191,36,0.18);
+}
+
+.btn-danger {
+    background: linear-gradient(to right, #ef4444, #ec4899);
+    color: #fff;
+    font-weight: 600;
+    border-radius: 0.5rem;
+    box-shadow: 0 2px 8px 0 rgba(239,68,68,0.12);
+    transition: all 0.2s;
+}
+.btn-danger:hover {
+    background: linear-gradient(to right, #dc2626, #db2777);
+    transform: translateY(-2px) scale(1.03);
+    box-shadow: 0 4px 16px 0 rgba(239,68,68,0.18);
+}
+
+.btn-info {
+    background: linear-gradient(to right, #3b82f6, #06b6d4);
+    color: #fff;
+    font-weight: 600;
+    border-radius: 0.5rem;
+    box-shadow: 0 2px 8px 0 rgba(59,130,246,0.12);
+    transition: all 0.2s;
+}
+.btn-info:hover {
+    background: linear-gradient(to right, #2563eb, #0e7490);
+    transform: translateY(-2px) scale(1.03);
+    box-shadow: 0 4px 16px 0 rgba(59,130,246,0.18);
+}
+
+.btn-secondary {
+    background: #e5e7eb;
+    color: #374151;
+    font-weight: 600;
+    border-radius: 0.5rem;
+    transition: all 0.2s;
+}
+.btn-secondary:hover {
+    background: #d1d5db;
+}
+
+/* Notificação */
+.notification {
+    border-radius: 0.75rem;
+    box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.18);
+    min-width: 220px;
+    max-width: 420px;
+    pointer-events: none;
+}
+.notification.show {
+    display: flex !important;
+    pointer-events: auto;
+}
+.animate-slideIn {
+    animation: slideIn 0.3s ease-out;
+}
+.animate-slideOut {
+    animation: slideOut 0.3s ease-out;
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateY(-30px) scale(0.98);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+@keyframes slideOut {
+    from {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+    to {
+        opacity: 0;
+        transform: translateY(-30px) scale(0.98);
+    }
+}
+
+/* Tomates (Pomodoros Visuais) */
+.tomato {
+    font-size: 1.7rem;
+    display: inline-block;
+    transition: transform 0.2s;
+}
+.tomato:hover {
+    transform: scale(1.15) rotate(-8deg);
+}
+
+/* Scrollbar Customizada */
+.scroll-custom::-webkit-scrollbar {
+    width: 6px;
+}
+.scroll-custom::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 10px;
+}
+.scroll-custom::-webkit-scrollbar-thumb {
+    background: linear-gradient(180deg, #667eea, #764ba2);
+    border-radius: 10px;
+}
+.scroll-custom::-webkit-scrollbar-thumb:hover {
+    background: linear-gradient(180deg, #764ba2, #667eea);
+}
